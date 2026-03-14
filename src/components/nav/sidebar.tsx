@@ -16,6 +16,7 @@ import {
   Globe,
   LogOut,
   ChevronDown,
+  UserCog,
 } from "lucide-react";
 import {
   DropdownMenu,
@@ -38,6 +39,7 @@ const nav = [
   { href: "/income-statement", label: "P&L", icon: FileText },
   { href: "/cash-flow", label: "Cash Flow", icon: Banknote },
   { href: "/payroll", label: "Payroll", icon: DollarSign },
+  { href: "/employees", label: "Employees", icon: UserCog },
   { href: "/forecast", label: "Forecast", icon: TrendingUp },
 ];
 
